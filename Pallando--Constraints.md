@@ -1,4 +1,3 @@
-#  Pallando Constraints
 This adds a collection of constraints devised by Pallando into f-Puzzles. They will be available to add to puzzles in setting mode and conflict highlighting will be applied in solving mode.
 
 ## Clock Lines
