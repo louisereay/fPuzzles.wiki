@@ -1,7 +1,10 @@
 This adds a collection of constraints devised by Pallando into f-Puzzles. They will be available to add to puzzles in setting mode and conflict highlighting will be applied in solving mode.
 
 ## Clock Lines
-Each adjacent digit must differ from the one before it by 2, wrapping from the grid size to 1. So [gridsize] can be next to [gridsize] - 2 or 2.
+Each adjacent digit must differ from its neighbours by 2, wrapping from the grid size to 1. So [gridsize] can be next to [gridsize] - 2 or 2.
+
+## Chinese Whisper Lines
+Each adjacent digit must differ by either 0 or 1 from its neighbours.
 
 ## Weak Palindrome Lines
 Digits that are the same distance from the ends of the line must match both in their odd/even parity and high/low parity. So 1 could match to 1 or 3 in a traditional 9x9 sudoku.
