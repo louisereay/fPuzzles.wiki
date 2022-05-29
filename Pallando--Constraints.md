@@ -13,7 +13,7 @@ Digits that are the same distance from the ends of the line must match both in t
 Digits that are the same distance from the ends of the line must sum to [gridsize] + 1. So in a 9x9 Sudoku, corresponding digits must sum to 10.
 
 ## Sweeper Cells
-There are 9 variants of the sweeper cell implemented, each with a different set of matching digits. The number in the sweeper cell is the total number of matching cells in the 3x3 grid centred on the sweeper cell.
+There are 9 variants of the sweeper cell implemented, each with a different set of matching digits. The number in the sweeper cell is the total number of matching cells in the 3x3 grid centred on the sweeper cell. Sweeper Cells are flaggable, when the flag is enabled, the centre square will not be counted.
 
 1. Doubles - 1,2,4,8,16
 1. Evens - 2,4,6,8,10,12,14,16
@@ -24,5 +24,8 @@ There are 9 variants of the sweeper cell implemented, each with a different set 
 1. Primes - 2,3,5,7,13
 1. Squares - 1,4,9,16
 1. Triangles - 1,3,6,10,15
+
+##Sum Dot
+A Sum Dot can be placed between two cells. The number in the dot represents the sum of the digits surrounding it. Sum Dot is flaggable. When flagged, the appearance of the dot will be blueish rather than brownish and the number will represent the remainder when the sum is divided by the grid size (if 0, then the grid size is used instead).
 
 Installation link: https://github.com/louisereay/fPuzzles/raw/main/Fpuzzles-PallandoConstraints.user.js
