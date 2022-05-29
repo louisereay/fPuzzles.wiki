@@ -25,7 +25,7 @@ There are 9 variants of the sweeper cell implemented, each with a different set 
 1. Squares - 1,4,9,16
 1. Triangles - 1,3,6,10,15
 
-##Sum Dot
+## Sum Dot
 A Sum Dot can be placed between two cells. The number in the dot represents the sum of the digits surrounding it. Sum Dot is flaggable. When flagged, the appearance of the dot will be blueish rather than brownish and the number will represent the remainder when the sum is divided by the grid size (if 0, then the grid size is used instead).
 
 Installation link: https://github.com/louisereay/fPuzzles/raw/main/Fpuzzles-PallandoConstraints.user.js
